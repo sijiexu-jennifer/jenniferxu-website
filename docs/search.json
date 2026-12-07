@@ -46,7 +46,7 @@
     "href": "blog/index.html",
     "title": "Blog",
     "section": "",
-    "text": "Better Forecasts, Better Investments?\n\n\nRevisiting our Investopedia experiment with gradient boosting\n\n\n\n\n\n\n\n\nNov 16, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes 95% Really Mean 95%?\n\n\nBootstrap confidence intervals and hypothesis tests through simulation\n\n\n\n\n\n\n\n\nNov 2, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nOne Curve, Four Economies\n\n\nAn interactive look at U.S. inflation and unemployment since 2000\n\n\n\n\n\n\n\n\nOct 26, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy One Year of Income Can Mislead\n\n\nMatching parents and children with SQL in Python\n\n\n\n\n\n\n\n\nOct 22, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Is America Growing?\n\n\nDomestic migration is reshaping the geography of U.S. population growth, 2020–2025\n\n\n\n\n\n\n\n\nOct 19, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Getting Richer Buy Longer Lives?\n\n\nIncome and life expectancy across countries, 2000–2023\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nHow Has Labor-Force Participation Changed Across Age Groups?\n\n\n\n\n\n\n\n\n\n\n\nSep 28, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Should a Budget-Conscious Reader Browse First?\n\n\nUsing rvest to turn a fictional bookstore catalog into an actionable recommendation\n\n\n\n\n\n\n\n\nSep 21, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy Do Students Who Study More Appear to Have Lower GPAs?\n\n\n\n\n\n\n\n\n\n\n\nSep 14, 2026\n\n\nJennifer Xu\n\n\n\n\n\nNo matching items"
+    "text": "How Much Is Square Footage Missing?\n\n\nPredicting home sale prices in Ames, Iowa\n\n\nSeven homes had exactly the same living area. How much closer can we get to their sale prices by looking at other details?\n\n\n\n\n\nDec 7, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nBetter Forecasts, Better Investments?\n\n\nRevisiting our Investopedia experiment with gradient boosting\n\n\n\n\n\n\n\n\nNov 16, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes 95% Really Mean 95%?\n\n\nBootstrap confidence intervals and hypothesis tests through simulation\n\n\n\n\n\n\n\n\nNov 2, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nOne Curve, Four Economies\n\n\nAn interactive look at U.S. inflation and unemployment since 2000\n\n\n\n\n\n\n\n\nOct 26, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy One Year of Income Can Mislead\n\n\nMatching parents and children with SQL in Python\n\n\n\n\n\n\n\n\nOct 22, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Is America Growing?\n\n\nDomestic migration is reshaping the geography of U.S. population growth, 2020–2025\n\n\n\n\n\n\n\n\nOct 19, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Getting Richer Buy Longer Lives?\n\n\nIncome and life expectancy across countries, 2000–2023\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nHow Has Labor-Force Participation Changed Across Age Groups?\n\n\n\n\n\n\n\n\n\n\n\nSep 28, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Should a Budget-Conscious Reader Browse First?\n\n\nUsing rvest to turn a fictional bookstore catalog into an actionable recommendation\n\n\n\n\n\n\n\n\nSep 21, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy Do Students Who Study More Appear to Have Lower GPAs?\n\n\n\n\n\n\n\n\n\n\n\nSep 14, 2026\n\n\nJennifer Xu\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/posts/post2/index.html",
@@ -880,5 +880,47 @@
     "title": "Better Forecasts, Better Investments?",
     "section": "Takeaway",
     "text": "Takeaway\nUnexpected news, competition and changing relationships make returns difficult to forecast. The broad input universe does not guarantee a diversified top-ten portfolio; sector and position concentration require the actual holdings. Without simulator trade records, I cannot attribute our classroom loss to technology exposure or an AI-related shock.\nThis retrospective test uses a fixed list of surviving companies and only 26 investment periods. Historical adjustments and assumed closing-price execution also limit realism. The more conservative model improves forecast error, but lowers realized return and Sharpe. Model complexity, forecast accuracy and investment usefulness are different questions—and each needs its own benchmark."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html",
+    "href": "blog/posts/post10/index.html",
+    "title": "How Much Is Square Footage Missing?",
+    "section": "",
+    "text": "HOUSING AND MACHINE LEARNING\nImagine looking at a house with 1,092 square feet of living space. What would be a reasonable offer? I found 7 sales in Ames, Iowa, in 2010 with exactly that much above-ground living area. Their prices ranged from $55,000 to $105,500. A model that only knows square footage gives every one of them the same estimate, $135,589. It overshoots even the most expensive one.\nThat example made me curious. How much more accurate could a buyer’s first estimate be if it accounted for other features of the house? To avoid drawing conclusions from a handful of unusual sales, I compare three approaches across the entire 2010 sample."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#what-could-a-buyer-know-before-making-an-offer",
+    "href": "blog/posts/post10/index.html#what-could-a-buyer-know-before-making-an-offer",
+    "title": "How Much Is Square Footage Missing?",
+    "section": "What could a buyer know before making an offer?",
+    "text": "What could a buyer know before making an offer?\nI use 2,930 residential sales from the Ames Housing data, originally documented by Dean De Cock. I predict the final price in dollars using details a buyer could reasonably check before closing. I leave out transaction details such as the conditions of the sale.\nMy benchmark fits a straight line relating price to living area. Each extra square foot adds the same amount to the estimate everywhere in town.\nA regression tree can treat houses differently. For example, it can split homes by construction year and then use different size cutoffs for older and newer homes. Each final group gets its average training price. Along with living area, I include neighborhood, construction and remodeling years, basement and lot size, garage capacity, full bathrooms and fireplaces.\nGradient boosting uses those same nine inputs. It starts at the average price and adds small trees that predict the mistakes left over. If a tree suggests raising an estimate by $20,000, I apply 5%, or $1,000, before fitting the next correction."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#how-i-chose-the-models",
+    "href": "blog/posts/post10/index.html#how-i-chose-the-models",
+    "title": "How Much Is Square Footage Missing?",
+    "section": "How I chose the models",
+    "text": "How I chose the models\nI practiced forecasting one year ahead twice. I trained on 2006–07 to predict 2008, then on 2006–08 to predict 2009. I ranked settings by their average mean absolute error (MAE) across those two years. A $10,000 overestimate counts just as much as a $10,000 underestimate.\nFor the single tree I varied depth and minimum group size. The best settings allowed 8 levels of splits and required 15 sales per final group. For boosting I varied depth and the number of trees. The best combination used 300 trees of maximum depth 3. Boosting already led in validation, averaging $18,411 in error.\nI locked those choices, refitted on all 2,589 earlier sales and opened the 2010 test set of 341 sales."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#how-close-were-the-estimates",
+    "href": "blog/posts/post10/index.html#how-close-were-the-estimates",
+    "title": "How Much Is Square Footage Missing?",
+    "section": "How close were the estimates?",
+    "text": "How close were the estimates?\n\n\n\nModel\nMAE\nRMSE\nWithin 10%\n\n\n\n\nSize only\n$38,869\n$54,748\n31.4%\n\n\nSingle tree\n$23,522\n$32,744\n50.1%\n\n\nBoosting\n$18,017\n$25,412\n59.8%\n\n\n\n\n\n\nAverage dollar miss on the same held-out sales. Shorter bars are better.\n\n\nBoosting cut MAE by 53.6% relative to size alone. Part of that gain comes with access to more information. The cleaner comparison is between the two tree models, which see identical inputs. Boosting saved another $5,505 per estimate in average absolute error.\nRoot mean squared error (RMSE) gives extra weight to large misses. Boosting wins on that measure too, although only about 59.8% of estimates land within 10% of the sale price.\n\n\n\nEach dot represents one 2010 sale. Points below the red line are underestimates. The largest absolute miss was $102,132."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#which-details-mattered",
+    "href": "blog/posts/post10/index.html#which-details-mattered",
+    "title": "How Much Is Square Footage Missing?",
+    "section": "Which details mattered?",
+    "text": "Which details mattered?\nI randomly swapped one feature across homes, kept the fitted model fixed and measured how much worse its estimates became. I repeated this 30 times per feature. Scrambling living area raised MAE by $11,555 on average, followed by neighborhood.\n\n\n\nAverage increase in test error when one feature loses its connection to the right house.\n\n\nRelated features can substitute for each other, and shuffling can create unlikely combinations. These amounts describe what the model relies on. They cannot tell a homeowner how much a renovation would add to the sale price.\nReplication files · Instructions · R analysis · Test predictions · GitHub"
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#what-i-would-use",
+    "href": "blog/posts/post10/index.html#what-i-would-use",
+    "title": "How Much Is Square Footage Missing?",
+    "section": "What I would use",
+    "text": "What I would use\nI would use boosting for a first estimate in this market. It won before and after the test year was revealed. But two Briardale homes from the opening example match on all nine inputs. Both received $102,486, yet they sold for $88,000 and $105,500. Before making an offer, I would inspect the property’s condition and check recent nearby sales. For another city or a later market, I would repeat the time-based test with local data."
   }
 ]
