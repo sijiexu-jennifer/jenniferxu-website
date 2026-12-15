@@ -1,0 +1,74 @@
+---
+title: "What Counts as an Interest Rate Surprise?"
+subtitle: "A Bayesian SVAR with two ways to read the same quarter"
+description: "I raised the short rate by one percentage point in the same model twice. Changing who moves first flipped the one-year GDP estimate."
+author: "Jennifer Xu"
+date: "2026-12-14"
+image: results/figures/timing.png
+categories: [Macroeconomics, Bayesian Statistics, R]
+page-layout: article
+navbar: false
+page-footer: false
+format:
+  html:
+    toc: false
+    code-tools: true
+    css: styles.css
+    fig-cap-location: bottom
+resources:
+  - code/**
+  - data/**
+  - results/**
+  - README.txt
+  - replication.zip
+---
+
+::: {.eyebrow}
+MACROECONOMICS AND BAYESIAN ESTIMATION
+:::
+
+Imagine opening the quarterly data and seeing two surprises. Borrowing costs went up, and the economy grew faster than expected. Did higher rates help the economy grow? Or did lenders see strong demand coming and raise rates in response?
+
+I tried to separate those stories by asking a narrower question. If the three-month Treasury bill rate unexpectedly rises from, say, 4% to 5%, **where does that leave real GDP a year later?** I got two different answers from the same data.
+
+![Each line gives the median GDP response under a different timing assumption. The dots mark one year.](results/figures/timing.png)
+
+## What was already predictable?
+
+I used [U.S. macroeconomic data](https://www.statsmodels.org/stable/datasets/generated/macrodata.html) from 1959 Q1 through 2007 Q4, stopping before the 2008 financial crisis. I tracked real GDP growth, CPI inflation and the three-month Treasury bill rate. I calculated growth and inflation as annualized quarterly log changes and kept the rate in percent.
+
+A **vector autoregression** (VAR) gives each variable its own equation. To predict this quarter’s inflation, for example, I use the previous four quarters of all three variables. After differencing and allowing for lags, I have 191 quarters to estimate the equations.
+
+The gap between each outcome and its prediction is a surprise. The trouble is that these gaps can move together. Stronger demand could unexpectedly lift both output and rates. The reduced-form VAR tells me how the errors co-move, but several different combinations of underlying shocks could produce that same pattern.
+
+## Who moves first?
+
+To turn the VAR into a **structural VAR (SVAR)**, I make a timing assumption. I put growth first, inflation second and the bill rate last. Growth can affect inflation immediately, and both can affect rates within the quarter. A separate rate shock has to wait until next quarter to affect either growth or inflation.
+
+I implement those restrictions with a Cholesky decomposition. It separates the correlated errors into three uncorrelated shocks in that order. I scale the rate shock to raise the bill rate by one percentage point on impact. A Treasury bill yield also reflects market expectations, so I interpret this as a **short-rate surprise**. Pinning it on a particular Federal Reserve decision would require more evidence.
+
+## How much confidence should I have?
+
+I standardized the series and used normal priors that shrink longer lags more, plus an inverse-Wishart prior for the error covariance matrix. My **prior** centers most coefficients at zero, with an exception for the rate’s own first lag because rates tend to persist. The **likelihood** measures how well each set of coefficients and error covariances explains the data under normally distributed errors. Combining them gives a **posterior** over both sets of unknowns.
+
+I used a Gibbs sampler, a form of Markov chain Monte Carlo (MCMC). Drawing coefficients is easier given a covariance matrix, and drawing that matrix is easier given the coefficients. Alternating between the two lets me carry uncertainty through the whole GDP calculation.
+
+I ran four chains from different starting values, discarded 500 draws per chain and kept 8,000 in total. The largest split R-hat across 45 parameters and the one-year GDP response was **1.0006**. A value close to one means the chains agree about as well as their own variation would suggest.
+
+![The four chains revisit similar values for the one-year GDP response. This checks the sampler. It cannot settle which timing assumption makes economic sense.](results/figures/chains.png)
+
+## What happens after the shock?
+
+An **impulse response** tracks the effect of a single shock over time. For each draw I compared two paths starting from the same history. Only one gets the surprise. I accumulated quarterly growth differences to recover the gap in the **level** of real GDP.
+
+![Lines show posterior medians. Shading covers the central 90% of draws at each horizon. The initial zeros for GDP and inflation follow from the timing restrictions.](results/figures/responses.png)
+
+A year later the bill rate is still **0.60 percentage points higher** at the median. Real GDP is about **0.10% lower**, consistent with households or firms delaying purchases. The 90% credible interval runs from -0.29% to 0.09%. About 80% of draws put GDP below its original path.
+
+Inflation is 0.13 percentage points higher at the median after a year. Its interval also crosses zero. One possible explanation is that bond traders anticipated inflation that my four lags missed.
+
+[Replication files](replication.zip) · [Instructions](README.txt) · [R analysis](code/analyze.R) · [Responses](results/irf.csv) · [GitHub](https://github.com/sijiexu-jennifer/jenniferxu-website/tree/main/blog/posts/post11)
+
+## Back to the opening question
+
+When I let rates move first, the one-year GDP median flips to **0.17% above baseline**. This ordering lets GDP respond immediately and assigns shared news to rates first. It can pick up the strong demand in my opening example. The alternative 90% interval runs from -0.05% to 0.42%, so both one-year intervals include zero. I would be cautious about claiming that a rate increase caused growth to rise or fall. The clearest finding is how much that answer depends on what I count as a surprise.

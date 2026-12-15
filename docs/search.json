@@ -46,7 +46,7 @@
     "href": "blog/index.html",
     "title": "Blog",
     "section": "",
-    "text": "How Much Is Square Footage Missing?\n\n\nPredicting home sale prices in Ames, Iowa\n\n\nSeven homes had exactly the same living area. How much closer can we get to their sale prices by looking at other details?\n\n\n\n\n\nDec 7, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nBetter Forecasts, Better Investments?\n\n\nRevisiting our Investopedia experiment with gradient boosting\n\n\n\n\n\n\n\n\nNov 16, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes 95% Really Mean 95%?\n\n\nBootstrap confidence intervals and hypothesis tests through simulation\n\n\n\n\n\n\n\n\nNov 2, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nOne Curve, Four Economies\n\n\nAn interactive look at U.S. inflation and unemployment since 2000\n\n\n\n\n\n\n\n\nOct 26, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy One Year of Income Can Mislead\n\n\nMatching parents and children with SQL in Python\n\n\n\n\n\n\n\n\nOct 22, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Is America Growing?\n\n\nDomestic migration is reshaping the geography of U.S. population growth, 2020–2025\n\n\n\n\n\n\n\n\nOct 19, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Getting Richer Buy Longer Lives?\n\n\nIncome and life expectancy across countries, 2000–2023\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nHow Has Labor-Force Participation Changed Across Age Groups?\n\n\n\n\n\n\n\n\n\n\n\nSep 28, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Should a Budget-Conscious Reader Browse First?\n\n\nUsing rvest to turn a fictional bookstore catalog into an actionable recommendation\n\n\n\n\n\n\n\n\nSep 21, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy Do Students Who Study More Appear to Have Lower GPAs?\n\n\n\n\n\n\n\n\n\n\n\nSep 14, 2026\n\n\nJennifer Xu\n\n\n\n\n\nNo matching items"
+    "text": "What Counts as an Interest Rate Surprise?\n\n\nA Bayesian SVAR with two ways to read the same quarter\n\n\nI raised the short rate by one percentage point in the same model twice. Changing who moves first flipped the one-year GDP estimate.\n\n\n\n\n\nDec 14, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much Is Square Footage Missing?\n\n\nPredicting home sale prices in Ames, Iowa\n\n\nSeven homes had exactly the same living area. How much closer can we get to their sale prices by looking at other details?\n\n\n\n\n\nDec 7, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nBetter Forecasts, Better Investments?\n\n\nRevisiting our Investopedia experiment with gradient boosting\n\n\n\n\n\n\n\n\nNov 16, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes 95% Really Mean 95%?\n\n\nBootstrap confidence intervals and hypothesis tests through simulation\n\n\n\n\n\n\n\n\nNov 2, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nOne Curve, Four Economies\n\n\nAn interactive look at U.S. inflation and unemployment since 2000\n\n\n\n\n\n\n\n\nOct 26, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy One Year of Income Can Mislead\n\n\nMatching parents and children with SQL in Python\n\n\n\n\n\n\n\n\nOct 22, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Is America Growing?\n\n\nDomestic migration is reshaping the geography of U.S. population growth, 2020–2025\n\n\n\n\n\n\n\n\nOct 19, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Getting Richer Buy Longer Lives?\n\n\nIncome and life expectancy across countries, 2000–2023\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nHow Has Labor-Force Participation Changed Across Age Groups?\n\n\n\n\n\n\n\n\n\n\n\nSep 28, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Should a Budget-Conscious Reader Browse First?\n\n\nUsing rvest to turn a fictional bookstore catalog into an actionable recommendation\n\n\n\n\n\n\n\n\nSep 21, 2026\n\n\nJennifer Xu\n\n\n\n\n\n\n\n\n\n\n\n\nWhy Do Students Who Study More Appear to Have Lower GPAs?\n\n\n\n\n\n\n\n\n\n\n\nSep 14, 2026\n\n\nJennifer Xu\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/posts/post2/index.html",
@@ -922,5 +922,47 @@
     "title": "How Much Is Square Footage Missing?",
     "section": "What I would use",
     "text": "What I would use\nI would use boosting for a first estimate in this market. It won before and after the test year was revealed. But two Briardale homes from the opening example match on all nine inputs. Both received $102,486, yet they sold for $88,000 and $105,500. Before making an offer, I would inspect the property’s condition and check recent nearby sales. For another city or a later market, I would repeat the time-based test with local data."
+  },
+  {
+    "objectID": "blog/posts/post11/index.html",
+    "href": "blog/posts/post11/index.html",
+    "title": "What Counts as an Interest Rate Surprise?",
+    "section": "",
+    "text": "MACROECONOMICS AND BAYESIAN ESTIMATION\nImagine opening the quarterly data and seeing two surprises. Borrowing costs went up, and the economy grew faster than expected. Did higher rates help the economy grow? Or did lenders see strong demand coming and raise rates in response?\nI tried to separate those stories by asking a narrower question. If the three-month Treasury bill rate unexpectedly rises from, say, 4% to 5%, where does that leave real GDP a year later? I got two different answers from the same data."
+  },
+  {
+    "objectID": "blog/posts/post11/index.html#what-was-already-predictable",
+    "href": "blog/posts/post11/index.html#what-was-already-predictable",
+    "title": "What Counts as an Interest Rate Surprise?",
+    "section": "What was already predictable?",
+    "text": "What was already predictable?\nI used U.S. macroeconomic data from 1959 Q1 through 2007 Q4, stopping before the 2008 financial crisis. I tracked real GDP growth, CPI inflation and the three-month Treasury bill rate. I calculated growth and inflation as annualized quarterly log changes and kept the rate in percent.\nA vector autoregression (VAR) gives each variable its own equation. To predict this quarter’s inflation, for example, I use the previous four quarters of all three variables. After differencing and allowing for lags, I have 191 quarters to estimate the equations.\nThe gap between each outcome and its prediction is a surprise. The trouble is that these gaps can move together. Stronger demand could unexpectedly lift both output and rates. The reduced-form VAR tells me how the errors co-move, but several different combinations of underlying shocks could produce that same pattern."
+  },
+  {
+    "objectID": "blog/posts/post11/index.html#who-moves-first",
+    "href": "blog/posts/post11/index.html#who-moves-first",
+    "title": "What Counts as an Interest Rate Surprise?",
+    "section": "Who moves first?",
+    "text": "Who moves first?\nTo turn the VAR into a structural VAR (SVAR), I make a timing assumption. I put growth first, inflation second and the bill rate last. Growth can affect inflation immediately, and both can affect rates within the quarter. A separate rate shock has to wait until next quarter to affect either growth or inflation.\nI implement those restrictions with a Cholesky decomposition. It separates the correlated errors into three uncorrelated shocks in that order. I scale the rate shock to raise the bill rate by one percentage point on impact. A Treasury bill yield also reflects market expectations, so I interpret this as a short-rate surprise. Pinning it on a particular Federal Reserve decision would require more evidence."
+  },
+  {
+    "objectID": "blog/posts/post11/index.html#how-much-confidence-should-i-have",
+    "href": "blog/posts/post11/index.html#how-much-confidence-should-i-have",
+    "title": "What Counts as an Interest Rate Surprise?",
+    "section": "How much confidence should I have?",
+    "text": "How much confidence should I have?\nI standardized the series and used normal priors that shrink longer lags more, plus an inverse-Wishart prior for the error covariance matrix. My prior centers most coefficients at zero, with an exception for the rate’s own first lag because rates tend to persist. The likelihood measures how well each set of coefficients and error covariances explains the data under normally distributed errors. Combining them gives a posterior over both sets of unknowns.\nI used a Gibbs sampler, a form of Markov chain Monte Carlo (MCMC). Drawing coefficients is easier given a covariance matrix, and drawing that matrix is easier given the coefficients. Alternating between the two lets me carry uncertainty through the whole GDP calculation.\nI ran four chains from different starting values, discarded 500 draws per chain and kept 8,000 in total. The largest split R-hat across 45 parameters and the one-year GDP response was 1.0006. A value close to one means the chains agree about as well as their own variation would suggest.\n\n\n\nThe four chains revisit similar values for the one-year GDP response. This checks the sampler. It cannot settle which timing assumption makes economic sense."
+  },
+  {
+    "objectID": "blog/posts/post11/index.html#what-happens-after-the-shock",
+    "href": "blog/posts/post11/index.html#what-happens-after-the-shock",
+    "title": "What Counts as an Interest Rate Surprise?",
+    "section": "What happens after the shock?",
+    "text": "What happens after the shock?\nAn impulse response tracks the effect of a single shock over time. For each draw I compared two paths starting from the same history. Only one gets the surprise. I accumulated quarterly growth differences to recover the gap in the level of real GDP.\n\n\n\nLines show posterior medians. Shading covers the central 90% of draws at each horizon. The initial zeros for GDP and inflation follow from the timing restrictions.\n\n\nA year later the bill rate is still 0.60 percentage points higher at the median. Real GDP is about 0.10% lower, consistent with households or firms delaying purchases. The 90% credible interval runs from -0.29% to 0.09%. About 80% of draws put GDP below its original path.\nInflation is 0.13 percentage points higher at the median after a year. Its interval also crosses zero. One possible explanation is that bond traders anticipated inflation that my four lags missed.\nReplication files · Instructions · R analysis · Responses · GitHub"
+  },
+  {
+    "objectID": "blog/posts/post11/index.html#back-to-the-opening-question",
+    "href": "blog/posts/post11/index.html#back-to-the-opening-question",
+    "title": "What Counts as an Interest Rate Surprise?",
+    "section": "Back to the opening question",
+    "text": "Back to the opening question\nWhen I let rates move first, the one-year GDP median flips to 0.17% above baseline. This ordering lets GDP respond immediately and assigns shared news to rates first. It can pick up the strong demand in my opening example. The alternative 90% interval runs from -0.05% to 0.42%, so both one-year intervals include zero. I would be cautious about claiming that a rate increase caused growth to rise or fall. The clearest finding is how much that answer depends on what I count as a surprise."
   }
 ]
